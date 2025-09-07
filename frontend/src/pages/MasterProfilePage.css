@@ -1,0 +1,86 @@
+.master-profile-page {
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-img-large {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #007bff;
+}
+
+.profile-header h1 {
+  margin-top: 1rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.profile-details,
+.profile-description,
+.rating-section {
+  padding: 1.5rem;
+  border-top: 1px solid #eee;
+  margin-bottom: 1.5rem;
+}
+
+.profile-details p,
+.profile-description p {
+  line-height: 1.6;
+}
+
+.rating-section h3,
+.profile-description h3 {
+  margin-top: 0;
+  color: #555;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.rating-section .form-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.rating-section .form-group input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 80px;
+}
+
+.rating-section button {
+  padding: 0.75rem 1.5rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.rating-section button:hover {
+  background-color: #218838;
+}
+
+.message {
+  color: #28a745;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: center;
+}
